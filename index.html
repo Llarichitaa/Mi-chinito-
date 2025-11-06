@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Llarichita</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Comic+Neue:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="./css/styles.css" />
+</head>
+<body>
+    <div class="hearts-container" id="hearts-container"></div>
+    <div class="floating-hearts" id="floating-hearts"></div>
+    <div class="notification" id="notification">Haz clic en el sobre para abrir la carta</div>
+    
+    <div class="container" id="main-container">
+        <div class="header">
+            <h1>Para ti mi<span class="special-name floating">  chinito 💗 </span></h1>
+            <p style="color: rgb(255, 255, 255); text-shadow: 0 0 10px rgba(255,0,119,0.5);">Haz clic en el sobre para tu sorpresa</p>
+        </div>
+        
+        <div class="envelope-wrapper" id="envelope-wrapper">
+            <div class="envelope" id="envelope">
+                <div class="envelope-front">
+                    <div class="envelope-flap"></div>
+                    <i class="fas fa-heart" style="color: white; font-size: 3rem; animation: pulse 1.5s infinite;"></i>
+                </div>
+                <div class="envelope-back">
+                    <div class="letter">
+                        <div class="paper-texture"></div>
+                        <div class="letter-content">
+                            <h2>Mi chinito dindo dindo💗</h2>
+                            <p>Odi odi , vengo a decirte</p>
+                            <p>algunas palabritas</p>
+                            <p>Contigo todo es mejor.</p>
+                            <div class="signature">Te amo</div>
+                        </div>
+                    </div>
+                    <i class="fas fa-heart" style="color: #ff4081; font-size: 2.5rem; animation: pulse 1.5s infinite; position: absolute; bottom: 10px; right: 10px;"></i>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <div class="fullscreen-letter" id="fullscreen-letter">
+        <div class="close-btn" id="close-btn">×</div>
+        <div class="paper-texture"></div>
+        <div class="fullscreen-letter-content">
+            <h2>Mi chinito🤴</h2>
+            <p>Odi odi , vengo a decirte algunas palabritas aunque como lo dije antes ,siento que no hay texto que demuestre todo lo siento por ti , pero simplemente quiero sacarte todos tus miedos y quiero que te sientas seguro conmigo,lo único que quiero es mostrarte el amor sincero bonito y el duradero sin fallas sin traumas sin llantos , algo que tanto como tú y yo merecemos de que no todo es fácil , pero si ambos ponemos de nuestra parte podremos lograr muchas cosas , lo único que quiero es que siempre siempre pertenezcas a mi lado , pase lo que pase créeme que yo trataré de siempre mostrarte todo lo positivo de la vida , lo valiente que eres y lo orgullosa que estoy de ti , sé que no te conozco tanto pero créeme que todo este tiempo que vamos amo todo de ti , cada cosa tuya la amo , hasta esa cicatriz que odias , yo la amo , y eso es porque yo veo tus imperfecciones como cosas perfectas , sé que quizás digas no existe la perfección pero yo te veo con ojos de amor , veo todo lo bello en ti todo magnífico , me tienes cautivada , enamorada, y muy llena de felicidad , créeme que nunca me había sentido tan feliz con alguien , así como lo soy contigo , lograste hacer brillar mis ojitos , lograste sacar todas mis personalidades y sobre todo mi lado más más cariñoso y sentimental solo contigo , desde ahora todos tus cumpleaños, las navidades, los año nuevos y las fechas más importantes que para ti eran como equis , serán más razones para sonreír juntos , ya te dije amorcito conmigo 0 miedos, vamos contra todos y contra todo creo que con esta cartita solo vengo a decirte lo mucho que te amo y que no vengas a sentirte nunca inseguro o confundido conmigo siempre siempre serás mi prioridad, y la razón por la cual sonrío a diario , te amo mi amor gracias por ser tu , mi chinito dindo dindo 💗
+</p>
+            <div class="signature">Siempre serás lo más bonito que pueden ver mis ojitos mi chinito pechocho</div>
+        </div>
+    </div>
+
+    
+</body>
+<script src="./js/script.js"></script>
+</html>
+<!DOCTYPE html>
+<html>
+<head>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+</head>
+<body style="background:rgb(0, 0, 0); margin:0; height:100vh; display:flex; justify-content:center; align-items:center;">
+
+<audio id="musica" src="musica.mp3"></audio>
+
+<script>
+document.body.addEventListener("click", function() {
+    var musica = document.getElementById("musica");
+    musica.play();
+});
+</script>
+
+</body>
+</html>
